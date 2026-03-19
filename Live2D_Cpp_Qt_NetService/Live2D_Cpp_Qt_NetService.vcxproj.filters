@@ -1,0 +1,138 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{4FC737F1-C7A5-4376-A066-2A32D752A2FF}</UniqueIdentifier>
+      <Extensions>qml;cpp;c;cc;cxx;def;odl;idl;hpj;bat;asm;asmx</Extensions>
+    </Filter>
+    <Filter Include="Header Files">
+      <UniqueIdentifier>{93995380-89BD-4b04-88EB-625FBE52EBFB}</UniqueIdentifier>
+      <Extensions>h;hh;hpp;hxx;hm;inl;inc;xsd</Extensions>
+    </Filter>
+    <Filter Include="Resource Files">
+      <UniqueIdentifier>{67DA6AB6-F800-4c08-8B7A-83BB121AAD01}</UniqueIdentifier>
+      <Extensions>qrc;rc;ico;cur;bmp;dlg;rc2;rct;bin;rgs;gif;jpg;jpeg;jpe;resx;tiff;tif;png;wav;mfcribbon-ms</Extensions>
+    </Filter>
+    <Filter Include="Form Files">
+      <UniqueIdentifier>{99349809-55BA-4b9d-BF79-8FDBB0286EB3}</UniqueIdentifier>
+      <Extensions>ui</Extensions>
+    </Filter>
+    <Filter Include="Translation Files">
+      <UniqueIdentifier>{639EADAA-A684-42e4-A9AD-28FC9BCB8F7C}</UniqueIdentifier>
+      <Extensions>ts</Extensions>
+    </Filter>
+    <Filter Include="Header Files\Window">
+      <UniqueIdentifier>{93ae4e8c-5856-4c15-be98-5cc80d9034d6}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\Window">
+      <UniqueIdentifier>{7e7f5f35-8913-4048-89d1-20e6437bdfae}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\DataStructure">
+      <UniqueIdentifier>{f802a692-8702-46f5-99d8-c901fced6d1f}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\Plugins">
+      <UniqueIdentifier>{56a3e4b6-cbf1-4b0b-87f4-794f25dac3d8}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\Plugins">
+      <UniqueIdentifier>{16c323a1-39cb-443d-9d86-41d40ec52e68}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\AIRequest">
+      <UniqueIdentifier>{d5c73abb-4511-4156-986a-d5aab57f2cf3}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\AIRequest\AI">
+      <UniqueIdentifier>{2cbab4e0-8373-47f4-ac80-5fcc3010672e}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\AIRequest">
+      <UniqueIdentifier>{748d2183-5fff-4321-9a6b-80160ca9c14f}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\QApp">
+      <UniqueIdentifier>{16431374-e093-4a75-b444-b6137b2f27ec}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\QApp">
+      <UniqueIdentifier>{c56816d0-d7ab-4f85-95d0-fa988762fa29}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <QtRcc Include="Live2D_Cpp_Qt_NetService.qrc">
+      <Filter>Resource Files</Filter>
+    </QtRcc>
+    <QtUic Include="Live2D_Cpp_Qt_NetService.ui">
+      <Filter>Form Files</Filter>
+    </QtUic>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="main.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="QAppConfiguration.cpp">
+      <Filter>Source Files\Window</Filter>
+    </ClCompile>
+    <ClCompile Include="PluginsMessageServer.cpp">
+      <Filter>Source Files\Plugins</Filter>
+    </ClCompile>
+    <ClCompile Include="dispatcher.cpp">
+      <Filter>Source Files\Plugins</Filter>
+    </ClCompile>
+    <ClCompile Include="ChildNetClient.cpp">
+      <Filter>Source Files\Window</Filter>
+    </ClCompile>
+    <ClCompile Include="AIRequest.cpp">
+      <Filter>Source Files\AIRequest</Filter>
+    </ClCompile>
+    <ClCompile Include="AIManager.cpp">
+      <Filter>Source Files\AIRequest</Filter>
+    </ClCompile>
+    <ClCompile Include="Live2D_Cpp_Qt_NetService.cpp">
+      <Filter>Source Files\QApp</Filter>
+    </ClCompile>
+    <ClCompile Include="SRWorker.cpp">
+      <Filter>Source Files\QApp</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <QtMoc Include="PluginsMessageServer.h">
+      <Filter>Header Files\Plugins</Filter>
+    </QtMoc>
+    <QtMoc Include="dispatcher.h">
+      <Filter>Header Files\Plugins</Filter>
+    </QtMoc>
+    <QtMoc Include="ChildNetClient.h">
+      <Filter>Header Files\Window</Filter>
+    </QtMoc>
+    <QtMoc Include="AIRequest.h">
+      <Filter>Header Files\AIRequest</Filter>
+    </QtMoc>
+    <QtMoc Include="Live2D_Cpp_Qt_NetService.h">
+      <Filter>Header Files\QApp</Filter>
+    </QtMoc>
+    <QtMoc Include="SRWorker.h">
+      <Filter>Header Files\QApp</Filter>
+    </QtMoc>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="ThreadQueue.h">
+      <Filter>Header Files\DataStructure</Filter>
+    </ClInclude>
+    <ClInclude Include="QAppConfiguration.h">
+      <Filter>Header Files\Window</Filter>
+    </ClInclude>
+    <ClInclude Include="PublicDataStruct.h">
+      <Filter>Header Files\DataStructure</Filter>
+    </ClInclude>
+    <ClInclude Include="include\ALL-AI.hpp">
+      <Filter>Header Files\AIRequest\AI</Filter>
+    </ClInclude>
+    <ClInclude Include="AIManager.h">
+      <Filter>Header Files\AIRequest</Filter>
+    </ClInclude>
+    <ClInclude Include="Instructions.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="include\nlohmann\json.hpp">
+      <Filter>Header Files\AIRequest\AI</Filter>
+    </ClInclude>
+    <ClInclude Include="ALL-AI-V3.hpp">
+      <Filter>Header Files\AIRequest\AI</Filter>
+    </ClInclude>
+  </ItemGroup>
+</Project>
